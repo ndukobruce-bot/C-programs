@@ -10,6 +10,7 @@ This repository contains C++ programs for the OOP 1 weekly activities up to and 
 - `week_04` - Loops
 - `week_05` - Arrays
 - `week_06` - Classes and objects
+- `week_08` - Constructors and destructors
 
 Each task is saved as a separate `.cpp` file with a meaningful file name.
 
