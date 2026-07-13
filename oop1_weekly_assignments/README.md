@@ -13,6 +13,7 @@ This repository contains C++ programs for the OOP 1 weekly activities up to and 
 - `week_08` - Constructors and destructors
 - `week_09` - Inheritance
 - `week_10` - Polymorphism
+- `week_11` - Encapsulation
 
 Each task is saved as a separate `.cpp` file with a meaningful file name.
 
