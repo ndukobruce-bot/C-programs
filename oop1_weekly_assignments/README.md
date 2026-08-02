@@ -1,6 +1,6 @@
 # OOP 1 Weekly Assignments
 
-This repository contains C++ programs for the OOP 1 weekly activities up to and including Week 6.
+This repository contains C and C++ programs for the OOP 1 weekly activities up to and including Week 13.
 
 ## Folder Structure
 
@@ -14,12 +14,14 @@ This repository contains C++ programs for the OOP 1 weekly activities up to and 
 - `week_09` - Inheritance
 - `week_10` - Polymorphism
 - `week_11` - Encapsulation
+- `week_12` - Abstraction
+- `week_13` - C++ files
 
-Each task is saved as a separate `.cpp` file with a meaningful file name.
+Each task is saved as a separate source file with a meaningful file name.
 
 ## Compile
 
-If `g++` is installed, run this command in PowerShell:
+If `g++` and `gcc` are installed, run this command in PowerShell:
 
 ```powershell
 .\build_all.ps1
